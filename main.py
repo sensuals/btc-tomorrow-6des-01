@@ -11,8 +11,9 @@ Derivation, from the live tape on 5 Dec 2026:
   rounded to 44,688. It sits above the reclaimed daily floor and
   below the session high and the 45.3k supply band.
 - Driver: the liquidation wave thinned after exhausting forced
-  sellers, spot reclaimed the broken daily floor off the held
-  weekend low, and thin Sunday liquidity pins the close to that
+  sellers, the weekend low held on its retest (the 6 Dec low
+  printed the same 40,832.87 after the bounce to 45,427.81 was
+  rejected), and thin Sunday liquidity pins the close to that
   first shelf instead of chasing the session high.
 
 The program is offline and deterministic: it writes the entry text
@@ -23,10 +24,10 @@ to entry.txt in the output directory (MAKEFUN_OUTPUT_DIR, default
 import os
 
 ENTRY = (
-    "BTC/USD $44,688: forced long liquidations exhausted the weekend "
-    "flush and spot reclaimed the broken daily floor, so thin Sunday "
-    "liquidity pins the close to the first retracement shelf below "
-    "the session high."
+    "BTC/USD $44,688: forced long liquidations exhausted the flush "
+    "and the weekend low held its retest, so thin Sunday liquidity "
+    "pins the close to the first retracement shelf below the "
+    "session high."
 )
 
 
